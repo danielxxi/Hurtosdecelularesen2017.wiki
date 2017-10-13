@@ -4,7 +4,7 @@ Para esta visualización en particular, elaboramos dos tipos de visualizaciones,
 
 Para la primera visualización (index.html), tomamos datos de caracter temporal (fecha -dia) correspondientes al periodo comprendido entre el 1 de Enero de 2017 al 31 de Agosto de 2017, agrupando cantiodad de hurtos de celular por departamento:
 
-![](https://github.com/danielxxi/Hurtosdecelularesen2017/blob/master/Heatmap2017.png?raw=true)
+![](https://github.com/danielxxi/Hurtosdecelularesen2017/blob/master/heatmap1.png?raw=true)
 
 Para la segunda visualización (indexhoraydia.html), comparamos la ocurrencia de hurtos por día de la semana y por hora del da, tomando dos datasets, cada uno correspondiente a 4 meses corridos de 2017: Enero-Abril/Mayo-Agosto.
 
